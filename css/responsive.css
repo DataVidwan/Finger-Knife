@@ -1,0 +1,181 @@
+/* responsive.css — Media queries for Gesture Slice */
+
+/* ── Small Laptops (1366×768 and below) ────────── */
+@media (max-width: 1400px) {
+    .glass-card {
+        padding: 30px 36px;
+    }
+
+    .stats-grid {
+        gap: 10px;
+    }
+
+    .stat-item {
+        padding: 10px 10px;
+    }
+
+    .stat-value {
+        font-size: 1.15rem;
+    }
+
+    .hud {
+        padding: 12px 18px;
+    }
+
+    .feature-pill {
+        padding: 6px 12px;
+        font-size: 0.72rem;
+    }
+}
+
+/* ── Tablets / Narrow Viewports ────────────────── */
+@media (max-width: 768px) {
+    .glass-card {
+        padding: 24px 24px;
+        max-width: 95%;
+    }
+
+    .welcome-content {
+        gap: 12px;
+        padding: 16px;
+    }
+
+    .features {
+        gap: 8px;
+    }
+
+    .feature-pill {
+        padding: 5px 10px;
+        font-size: 0.68rem;
+    }
+
+    .btn {
+        padding: 12px 32px;
+        font-size: 0.8rem;
+    }
+
+    .gameover-buttons .btn {
+        padding: 10px 24px;
+        font-size: 0.75rem;
+    }
+
+    .hud {
+        padding: 10px 14px;
+    }
+
+    .hud-left {
+        padding: 8px 12px;
+    }
+
+    .hud-timer {
+        padding: 6px 10px;
+    }
+
+    .timer-value {
+        font-size: 1.1rem;
+    }
+
+    .btn-pause {
+        width: 36px;
+        height: 36px;
+        font-size: 0.95rem;
+    }
+
+    .stats-grid {
+        gap: 8px;
+    }
+
+    .stat-item {
+        padding: 10px 8px;
+    }
+
+    .stat-value {
+        font-size: 1.1rem;
+    }
+
+    .sound-toggle {
+        width: 36px;
+        height: 36px;
+        font-size: 0.95rem;
+        bottom: 14px;
+        left: 14px;
+    }
+
+    .calibration-instruction {
+        padding: 18px 28px;
+    }
+
+    .hand-lost {
+        bottom: 60px;
+        font-size: 0.75rem;
+        padding: 6px 16px;
+    }
+}
+
+/* ── Very Small Screens ────────────────────────── */
+@media (max-width: 480px) {
+    .logo-text {
+        font-size: 2rem;
+        letter-spacing: 1px;
+    }
+
+    .glass-card {
+        padding: 20px 18px;
+    }
+
+    .description {
+        font-size: 0.82rem;
+    }
+
+    .features {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .gameover-buttons {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .gameover-buttons .btn {
+        width: 100%;
+    }
+
+    .stats-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+/* ── Tall Screens ──────────────────────────────── */
+@media (min-aspect-ratio: 4/3) and (max-height: 700px) {
+    .welcome-content {
+        gap: 8px;
+    }
+
+    .logo-text {
+        font-size: 2.2rem;
+    }
+
+    .tagline {
+        font-size: 0.9rem;
+    }
+
+    .description {
+        display: none;
+    }
+
+    .high-score-display {
+        margin-top: 4px;
+    }
+
+    .glass-card {
+        padding: 24px 32px;
+    }
+}
+
+/* ── High DPI Screens ──────────────────────────── */
+@media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) {
+    .loading-ring {
+        border-width: 2px;
+    }
+}
